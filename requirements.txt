@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+qiskit
+qiskit-ibm-runtime
+requests
+python-dotenv
+pydantic
